@@ -1,0 +1,29 @@
+body {
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  text-align: center;
+}
+
+input, select {
+  padding: 4px;
+}
+
+button {
+  padding: 4px 8px;
+  margin: 2px;
+}
+
+tfoot td {
+  font-weight: bold;
+}

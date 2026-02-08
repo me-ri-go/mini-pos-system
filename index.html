@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>商品登録・見積もり</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>商品マスター登録</h2>
+<input type="text" id="newProductName" placeholder="商品名">
+<input type="number" id="newProductPrice" placeholder="単価">
+<button onclick="addMasterProduct()">商品マスターに追加</button>
+
+<hr>
+
+<h2>見積もり</h2>
+<button onclick="addRow()">＋ 商品追加</button>
+
+<br><br>
+<label>
+  消費税率：
+  <input type="number" id="taxRate" value="10" min="0"> %
+</label>
+
+<table id="productTable">
+  <thead>
+    <tr>
+      <th>商品</th>
+      <th>単価</th>
+      <th>個数</th>
+      <th>小計</th>
+      <th>削除</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+  <tfoot>
+    <tr>
+      <td colspan="3">合計（税込）</td>
+      <td id="grandTotal">0</td>
+      <td></td>
+    </tr>
+  </tfoot>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
